@@ -14,3 +14,15 @@
 
 * Jag ska ta fram en övergripande css-fil och skapa header och meny.
 
+# 2018-01-26
+
+## Vad har jag lärt mig / Vad var svårt?
+
+* Jag har lärt mig mer om hur man kan skriva css kod till html genom att använda procent istället för exakta mått
+* Svårt var att komma igång ordentligt men med bra hjälp gick det
+
+## Vad ska jag göra nästa gång?
+
+* Nästa gång ska jag fortsätta fixa mina grids så de stämmer överänns med min mockup
+
+
