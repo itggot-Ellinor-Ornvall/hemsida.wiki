@@ -7,8 +7,8 @@
 
 ## Vad har jag lärt mig / Vad var svårt?
 
-*Att börja skriva koden är svårt. 
-*Jag har lärt mig hur man skapar repo.
+* Att börja skriva koden är svårt. 
+* Jag har lärt mig hur man skapar repo.
 
 ## Vad ska jag göra nästa gång?
 
