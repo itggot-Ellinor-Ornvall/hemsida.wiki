@@ -25,4 +25,11 @@
 
 * Nästa gång ska jag fortsätta fixa mina grids så de stämmer överänns med min mockup
 
+# 2018-02-02
+
+* Jag har lärt mig hur man fortsätter göra grids
+* Svårt var att komma igång ordentligt då jag inte fick hjälp
+
+* Nästa gång ska jag fortsätta göra grids
+
 
