@@ -1,3 +1,8 @@
+# 2018-02-09
+* Jag har lärt mig hur man fortsätter göra grids och hur man lägger in en bild
+* Svårt var att få alla delar av hemsidan i rätt grids
+
+* Nästa gång ska jag fortsätta med första sidan, göra knappar och lägga in text
 # 2018-02-02
 
 * Jag har lärt mig hur man fortsätter göra grids
