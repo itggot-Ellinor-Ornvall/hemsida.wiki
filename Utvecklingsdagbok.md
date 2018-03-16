@@ -1,3 +1,13 @@
+# 2018-03-16
+* Jag har fått respons på mitt arbete i minimatris och jag ska komplettera min hemsida med PS. Jag har kollat på Kiwis videor på hur man använder PS för att få in ett PS moment i mitt arbete.
+* Svårt var att lyckas i PS
+
+* Nästa gång ska jag jobba med PS och eventuellt använda Stasis på min sida.
+
+
+# Vet ej datum, skriver i efterhand
+* Jag har gjort en knapp som länkar vidare till nästa sida samt lämnat in mitt arbete. 
+
 # 2018-02-09
 * Jag har lärt mig hur man fortsätter göra grids och hur man lägger in en bild
 * Svårt var att få alla delar av hemsidan i rätt grids
